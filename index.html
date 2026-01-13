@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional DrawPad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="toolbar">
+        <!-- Drawing Tools -->
+        <div class="tool-group">
+            <button id="btn-brush" class="active" title="Brush Tool">Brush</button>
+            <button id="btn-eraser" title="Eraser Tool">Eraser</button>
+            <button id="btn-rect" title="Rectangle Tool">Rectangle</button>
+            <button id="btn-circle" title="Circle Tool">Circle</button>
+        </div>
+
+        <!-- Settings -->
+        <div class="tool-group">
+            <label>Color:</label>
+            <input type="color" id="color-picker" value="#000000">
+            <label>Size:</label>
+            <input type="range" id="size-slider" min="1" max="50" value="5">
+            <span id="size-val">5</span>
+        </div>
+
+        <!-- Canvas Actions -->
+        <div class="tool-group">
+            <button id="btn-undo">Undo</button>
+            <button id="btn-clear">Clear All</button>
+            <button id="btn-save" class="btn-primary">Save Image</button>
+        </div>
+    </div>
+
+    <div class="canvas-container" id="container">
+        <!-- The main canvas stores the actual drawing -->
+        <canvas id="main-canvas"></canvas>
+        <!-- The temp canvas is for previews (like shapes being dragged) -->
+        <canvas id="temp-canvas"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
